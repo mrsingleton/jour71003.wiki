@@ -16,10 +16,10 @@ Don't fall under 3.0 GPA. Everything listed below is bad news.
 |:--:|:--:|:--:|:--|
 |B-|80-82|2.7|Academic probation|
 |C+|77-79|2.3||
-|C|73-76|2.0||
+|C|73-76|2.0|Grade of C is the lowest passing grade in the graduate division|
 |C-|70-72|1.7||
 |D+|67-69|1.3||
-|D|60-66|1.0|Grade of D is the lowest passing grade in the undergraduate division|
+|D|60-66|1.0||
 |F|0-59|0.0||
 |W|||Withdrew (official, does not affect GPA)|
 |WN|||Never attended, never withdrew (does not affect GPA)|
