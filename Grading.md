@@ -14,10 +14,10 @@ Don't fall under 3.0 GPA. Everything listed below is bad news.
 
 |Grade|Percentage|GPA|Definition|
 |:--:|:--:|:--:|:--|
-|B-|80-82|2.7||
+|B-|80-82|2.7|Academic probation|
 |C+|77-79|2.3||
 |C|73-76|2.0||
-|C-|70-72|1.7|Academic probation|
+|C-|70-72|1.7||
 |D+|67-69|1.3||
 |D|60-66|1.0|Grade of D is the lowest passing grade in the undergraduate division|
 |F|0-59|0.0||
