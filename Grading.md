@@ -4,11 +4,11 @@ This course's grading scale follows the same one used by our parent school, CUNY
 
 |Grade|Percentage|GPA|Definition|
 |:--:|:--:|:--:|:--|
-|A+|97-100|4.0|Good academic standing|
-|A|93-96|4.0||
+|A+|97-100|4.0||
+|A|93-96|4.0|Excellent|
 |A-|90-92|3.7||
 |B+|87-89|3.3||
-|B|83-86|3.0||
+|B|83-86|3.0|Good|
 
 Don't fall under 3.0 GPA. Everything listed below is bad news.
 
@@ -16,7 +16,7 @@ Don't fall under 3.0 GPA. Everything listed below is bad news.
 |:--:|:--:|:--:|:--|
 |B-|80-82|2.7|Academic probation|
 |C+|77-79|2.3||
-|C|73-76|2.0|Grade of C is the lowest passing grade in the graduate division|
+|C|73-76|2.0|Fair (a grade of C is the lowest passing grade in the graduate division)|
 |C-|70-72|1.7||
 |D+|67-69|1.3||
 |D|60-66|1.0||
