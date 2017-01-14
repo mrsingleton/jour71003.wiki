@@ -1,4 +1,4 @@
-This course's grading scale follows the same one used by our parent school, CUNY Graduate Center, as outlined in the GC Student Handbook.
+This course's grading scale follows the same scale established by our parent institution, CUNY Graduate Center, as outlined in the GC Student Handbook.
 [View PDF](https://www.gc.cuny.edu/CUNY_GC/media/CUNY-Graduate-Center/PDF/Publications/Student_Handbook_web.pdf), *see pg. 53*
 
 |Grade|Percentage|GPA|Definition|
