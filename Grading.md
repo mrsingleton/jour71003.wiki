@@ -10,7 +10,7 @@ This course's grading scale follows the same one used by our parent school, CUNY
 |B+|87-89|3.3||
 |B|83-86|3.0|Good|
 
-Don't let your grade, or your overall GPA, fall below this point. Everything listed after this point is bad news.
+Do not let your grade, or your overall GPA, fall below this point. Everything listed in the following table is bad news.
 
 |Grade|Percentage|GPA|Definition|
 |:--:|:--:|:--:|:--|
